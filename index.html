@@ -535,8 +535,17 @@
             transition: transform 0.5s ease;
         }
 
+        .mosaic-card.photo-fit img {
+            object-fit: contain;
+            background-color: #c8deee;
+        }
+
         .mosaic-card:hover img {
             transform: scale(1.08);
+        }
+
+        .mosaic-card.photo-fit:hover img {
+            transform: none;
         }
 
         .mosaic-card.tall { grid-column: span 4; grid-row: span 2; }
@@ -979,7 +988,7 @@
                     <div class="mosaic-card wide" data-aos="zoom-in" data-aos-delay="400" onclick="openModal('assets/images/lanscape_2.jpeg')">
                         <img src="assets/images/lanscape_2.jpeg" alt="Foto 5">
                     </div>
-                    <div class="mosaic-card tall" data-aos="zoom-in" data-aos-delay="500" onclick="openModal('assets/images/1.JPG')">
+                    <div class="mosaic-card square photo-fit" data-aos="zoom-in" data-aos-delay="500" onclick="openModal('assets/images/1.JPG')">
                         <img src="assets/images/1.JPG" alt="Foto 6">
                     </div>
                     <div class="mosaic-card square" data-aos="zoom-in" data-aos-delay="600" onclick="openModal('assets/images/background_putih_2.JPG')">
